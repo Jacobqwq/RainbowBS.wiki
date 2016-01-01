@@ -1,9 +1,9 @@
 
 # What is RainbowBS
 
- RainbowBS(RBS) is an open-source base library developped for embeded systems especially with limit resources.
+ RainbowBS(RBS) is an open-source base library developed for embedded systems especially with limit resources.
 
- RBS is written by C language in compliance with the ISO/IEC 9899:1999 standard and it is set-up to be highly portable.Therefore it is independent of hardware architecture and can be incorporated into low cost microcontrollers like 8051,AVR,PIC,ARM and etc...,just with samll porting code.
+ RBS is written by C language in compliance with the ISO/IEC 9899:1999 standard and it is set-up to be highly portable.Therefore it is independent of hardware architecture and can be incorporated into low cost micro-controllers like 8051,AVR,PIC,ARM and etc...,just with small porting code.
 
 ---------------------------------------------------------------------------
 
@@ -17,7 +17,7 @@
    - __Portable__:RBS is written by C language,so it is portable on any C compiler compatible with the C99 standard .
    - __Configurable__:RBS has base components and optional advanced components listed below.
 
-    |Basic Type|Basic Macros|System/CPU Info.|Memory Operation|Convertion releted|
+    |Basic Type|Basic Macros|System/CPU Info.|Memory Operation|Conversion releted|
     |:--------:|:----------:|:--------------:|:--------------:|:----------------:|
     |base      |base        |base            |base            |base              |
 
@@ -26,7 +26,7 @@
     |optional     |optional                |optional                 |optional  |
 
    - __OS Independence__:RBS can run with or without OS support.It offers threadsafe feature for OS.
-   - __PC Tools__:RAutoConfig for generate configration file by UI.
+   - __PC Tools__:RAutoConfig for generate configurable file by UI.
 
 
 ---------------------------------------------------------------------------
@@ -43,7 +43,7 @@
 
  RainbowBS is an open-source base library for embedded systems.
  This is a free software and opened for education,research and commercial developments
- under license policy of following trems.
+ under license policy of following terms.
 
  > Copyright &copy; 2015-2016 QWQ(jacobqwq@icloud.com).
  > All rights reserved.
